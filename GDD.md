@@ -212,7 +212,7 @@
 
 # 결산
 
-<img width="1068" height="864" alt="Pasted image 20260928124207" src="https://github.com/user-attachments/assets/14f27ab1-6985-40fa-80f3-0ae1c1b9b15b" />
+<img width="1068" height="764" alt="Pasted image 20260928124207" src="https://github.com/user-attachments/assets/14f27ab1-6985-40fa-80f3-0ae1c1b9b15b" />
 
 - 이번 전투의 자세한 통계 제공
 	- 블랙홀 레벨
