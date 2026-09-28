@@ -2,6 +2,10 @@
 
 # 전투
 
+## 화면 구성
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/b27d1ac0-bb02-4973-8268-382d85ff5129" />
+
 ## 플레이어
 
 <img width="492" height="325" alt="Pasted image 20260928104605" src="https://github.com/user-attachments/assets/f8dd7988-68f6-45c6-9cc9-aa038a785d8c" />
