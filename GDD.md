@@ -84,7 +84,7 @@
 	- 전기 치명타도 노란색 효과<br><img width="397" height="342" alt="Pasted image 20260928113302" src="https://github.com/user-attachments/assets/ea483425-fce3-4e89-8b64-626d610d325c" />
 
 
-### 황금 소행성
+#### 황금 소행성
 
 <img width="131" height="98" alt="Pasted image 20260928114201" src="https://github.com/user-attachments/assets/c5b4fdf3-f010-46f4-aff1-5368d6b6425a" />
 
